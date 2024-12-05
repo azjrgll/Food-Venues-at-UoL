@@ -14,6 +14,7 @@
 		18B47C4D2CFCA8A70035BF86 /* Assignment2.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 18B47C4B2CFCA8A70035BF86 /* Assignment2.xcdatamodeld */; };
 		18B47C4F2CFCA8A90035BF86 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 18B47C4E2CFCA8A90035BF86 /* Assets.xcassets */; };
 		18B47C522CFCA8A90035BF86 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 18B47C502CFCA8A90035BF86 /* LaunchScreen.storyboard */; };
+		18DB29C92D012C9F0064F5AF /* track.gpx in Resources */ = {isa = PBXBuildFile; fileRef = 18DB29C82D012C9E0064F5AF /* track.gpx */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -26,6 +27,7 @@
 		18B47C4E2CFCA8A90035BF86 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		18B47C512CFCA8A90035BF86 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		18B47C532CFCA8A90035BF86 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		18DB29C82D012C9E0064F5AF /* track.gpx */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; name = track.gpx; path = ../../../../UsersLocation/UsersLocation/track.gpx; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -66,6 +68,7 @@
 				18B47C502CFCA8A90035BF86 /* LaunchScreen.storyboard */,
 				18B47C532CFCA8A90035BF86 /* Info.plist */,
 				18B47C4B2CFCA8A70035BF86 /* Assignment2.xcdatamodeld */,
+				18DB29C82D012C9E0064F5AF /* track.gpx */,
 			);
 			path = Assignment2;
 			sourceTree = "<group>";
@@ -129,6 +132,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				18B47C522CFCA8A90035BF86 /* LaunchScreen.storyboard in Resources */,
+				18DB29C92D012C9F0064F5AF /* track.gpx in Resources */,
 				18B47C4F2CFCA8A90035BF86 /* Assets.xcassets in Resources */,
 				18B47C4A2CFCA8A70035BF86 /* Main.storyboard in Resources */,
 			);
